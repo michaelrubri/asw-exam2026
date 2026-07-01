@@ -55,7 +55,7 @@ cd server
 npm install
 ```
 
-Creazione del file `server/.env` (non deve essere pubblicato):
+Creazione del file `server/.env`:
 
 ```env
 PORT=3000
